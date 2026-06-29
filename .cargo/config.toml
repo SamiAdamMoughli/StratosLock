@@ -1,0 +1,11 @@
+[build]
+# Target architecture for safety-critical real-time processors
+# (e.g., thumbv7em-none-eabihf for ARM Cortex-R5/R7 with hardware floating-point)
+target = "thumbv7em-none-eabihf"
+
+[target.thumbv7em-none-eabihf]
+# Instructs the compiler to use our explicit memory layout script during linking
+rustflags = [
+  "-C", "link-arg=-Tmemory.x",
+  "-C", "link-arg=-Bstatic",
+]

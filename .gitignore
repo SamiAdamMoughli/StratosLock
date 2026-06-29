@@ -1,0 +1,26 @@
+# Added by cargo
+/target
+
+# Remove this if you want to force lock file changes to be ignored
+# (Standard practice keeps Cargo.lock tracked for binaries, but ignored for libraries)
+# Cargo.lock
+
+# IDE and Editor workspace directories
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Python runtime artifacts (for fuzzer.py execution)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Local environment or development configuration files
+.env

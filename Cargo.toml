@@ -1,0 +1,11 @@
+[package]
+name = "avionics_gcs"
+version = "1.0.0"
+edition = "2021"
+authors = ["Avionics Systems Architecture Group"]
+
+[profile.release]
+panic = "abort"      # Disables stack unwinding; vital for predictable real-time execution
+opt-level = "z"      # Optimize for size to fit tightly into radiation-hardened flash memory
+lto = true           # Link-Time Optimization to eliminate dead code paths completely
+codegen-units = 1    # Maximizes optimization across the entire compilation unit
