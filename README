@@ -1,5 +1,9 @@
 # StratosLock: High-Integrity Avionics Tracking Core
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamiAdamMoughli/StratosLock/logo_stratoslock.png" alt="StratosLock Logo" width="600">
+</p>
+
 StratosLock is a safety-critical, bare-metal drone tracking core engineered specifically for deployment on uncrewed tactical systems where deterministic performance and absolute security are non-negotiable. Operating completely without a standard operating system or dynamic heap allocation (`#![no_std]`), StratosLock isolates itself from traditional software vulnerabilities. The architecture relies exclusively on memory-mapped hardware abstractions to interface with secure tactical data links and NSA-approved Type 1 cryptographic co-processors, providing a concrete foundational blueprint suitable for rigorous DO-178C Design Assurance Level A (DAL A) auditing.
 
 ## Architectural Overview
